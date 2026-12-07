@@ -6,6 +6,8 @@ I keep production systems reliable: GCP infrastructure, Kubernetes, Terraform,
 CI/CD, and observability — with incident response, SLO/SLA ownership, and
 root-cause analysis at the center of the work.
 
+**Freelance:** I also take on select projects — websites built & hosted, app deployment, Terraform/GCP infrastructure, monitoring, and automation. Services & process: https://sufiyanclabs.github.io/#services
+
 ## Core stack
 - **Cloud & Infrastructure:** GCP, Kubernetes (GKE), Terraform, Linux
 - **Observability:** Prometheus, Grafana, alerting, SLO/SLA tracking
