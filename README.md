@@ -19,8 +19,11 @@ root-cause analysis at the center of the work.
 - **DevOps Engineer** — Anthem · Oct 2016 – May 2019
 - **Linux System Administrator** — Verizon · Oct 2015 – Sep 2016
 
-## Currently building (showcase projects)
-- **sre-infra-lab** — Terraform modules for GCP: VPC, GKE, IAM, with GitHub Actions CI
+## Showcase projects
+
+- **[sre-infra-lab](https://github.com/sufiyanclabs/sre-infra-lab)** — Terraform modules for GCP: custom VPC, GKE, least-privilege IAM, with GitHub Actions CI (fmt + validate on every push) ✅
+
+### Currently building
 - **observability-stack** — Prometheus + Grafana, alert rules, and an SLO dashboard, one-command local run
 - **incident-automation** — Python tooling for alert triage, health checks, and postmortem drafts
 - **status-app** — a live uptime/status application deployed on my own domain
