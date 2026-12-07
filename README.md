@@ -37,5 +37,5 @@ Claude Code) — the same discipline I use at work, applied at home.
 
 ## Contact
 - Email: sufiyanclabs@gmail.com
-- LinkedIn: https://www.linkedin.com/in/mohammadkhan
+- LinkedIn: linkedin.com/in/mohammad-khan-527a64155
 - Website: https://andthishappenedshow.com
