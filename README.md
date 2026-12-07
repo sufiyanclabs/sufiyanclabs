@@ -1,0 +1,38 @@
+# Mohammad Khan — Site Reliability / DevOps Engineer
+
+Atlanta, GA · 10+ years across Linux systems, DevOps, and Site Reliability Engineering
+
+I keep production systems reliable: GCP infrastructure, Kubernetes, Terraform,
+CI/CD, and observability — with incident response, SLO/SLA ownership, and
+root-cause analysis at the center of the work.
+
+## Core stack
+- **Cloud & Infrastructure:** GCP, Kubernetes (GKE), Terraform, Linux
+- **Observability:** Prometheus, Grafana, alerting, SLO/SLA tracking
+- **Delivery:** Jenkins, Bamboo, CI/CD pipelines
+- **Reliability practice:** Incident response, post-mortems, runbooks, on-call
+
+## Experience
+- **SRE** — Licent Technologies, Cumming GA · Jul 2025 – present
+- **SRE** — The Home Depot · Jun 2020 – Jun 2025
+- **DevOps Engineer** — Delta Air Lines · Jun 2019 – Jun 2020
+- **DevOps Engineer** — Anthem · Oct 2016 – May 2019
+- **Linux System Administrator** — Verizon · Oct 2015 – Sep 2016
+
+## Currently building (showcase projects)
+- **sre-infra-lab** — Terraform modules for GCP: VPC, GKE, IAM, with GitHub Actions CI
+- **observability-stack** — Prometheus + Grafana, alert rules, and an SLO dashboard, one-command local run
+- **incident-automation** — Python tooling for alert triage, health checks, and postmortem drafts
+- **status-app** — a live uptime/status application deployed on my own domain
+- **sre-agent** — an AI agent that reads logs and metrics and drafts a root-cause summary
+- **media-pipeline-agent** — automation and QC agents from a real self-hosted media production system (Postiz, Docker, Cloudflare Tunnel, local AI)
+
+## Also running
+Self-hosted infrastructure on my own hardware: Docker services behind a
+Cloudflare Tunnel, Tailscale networking, and local LLM tooling (Ollama,
+Claude Code) — the same discipline I use at work, applied at home.
+
+## Contact
+- Email: sufiyanclabs@gmail.com
+- LinkedIn: https://www.linkedin.com/in/mohammadkhan
+- Website: https://andthishappenedshow.com
