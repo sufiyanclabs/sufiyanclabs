@@ -24,9 +24,9 @@ root-cause analysis at the center of the work.
 - **[sre-infra-lab](https://github.com/sufiyanclabs/sre-infra-lab)** — Terraform modules for GCP: custom VPC, GKE, least-privilege IAM, with GitHub Actions CI (fmt + validate on every push) ✅
 - **[observability-stack](https://github.com/sufiyanclabs/observability-stack)** — one-command Prometheus + Grafana stack: SLO dashboard, alert rules, instrumented sample app, all provisioned as code ✅
 - **[incident-automation](https://github.com/sufiyanclabs/incident-automation)** — dependency-free Python incident tooling: health checks, alert triage, postmortem drafts — unit-tested, demo-verified in CI ✅
+- **[status-app](https://github.com/sufiyanclabs/status-app)** — live status page + JSON API (Python, zero dependencies): checks real services and rolls them up to operational / degraded / outage ✅
 
 ### Currently building
-- **status-app** — a live uptime/status application deployed on my own domain
 - **sre-agent** — an AI agent that reads logs and metrics and drafts a root-cause summary
 - **media-pipeline-agent** — automation and QC agents from a real self-hosted media production system (Postiz, Docker, Cloudflare Tunnel, local AI)
 
