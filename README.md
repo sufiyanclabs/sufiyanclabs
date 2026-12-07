@@ -27,8 +27,7 @@ root-cause analysis at the center of the work.
 - **[status-app](https://github.com/sufiyanclabs/status-app)** — live status page + JSON API (Python, zero dependencies): checks real services and rolls them up to operational / degraded / outage ✅
 - **[oncall-buddy](https://github.com/sufiyanclabs/oncall-buddy)** — local-first incident agent: takes alert webhooks from Alertmanager, CloudWatch, Azure Monitor or GCP, builds a plain-English incident brief, delivers to Slack/Teams. One container, runs anywhere ✅
 
-### Currently building
-- **media-pipeline-agent** — automation and QC agents from a real self-hosted media production system (Postiz, Docker, Cloudflare Tunnel, local AI)
+- **[media-pipeline-agent](https://github.com/sufiyanclabs/media-pipeline-agent)** — run folders, stage gates and QC checks for a real self-hosted media production pipeline (Postiz, Docker, Cloudflare Tunnel, local AI) ✅
 
 ## Also running
 Self-hosted infrastructure on my own hardware: Docker services behind a
